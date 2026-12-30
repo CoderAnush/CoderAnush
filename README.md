@@ -108,7 +108,7 @@ const anush = {
 
 | | Role | What I did |
 |---|---|---|
-| **Jun 2026**<br/>✅ Completed | **AI & Edge Computing Intern**<br/>Larsen & Toubro, Chennai | Led a 4-person team. Built a biomedical-waste classifier end to end: a 9,124-image dataset in Roboflow, YOLOv11 Nano trained to **95.5% mAP@50**, served through Streamlit and Power BI. |
+| **Jun 2026** | **AI & Edge Computing Intern**<br/>Larsen & Toubro, Chennai | Led a 4-person team. Built a biomedical-waste classifier end to end: a 9,124-image dataset in Roboflow, YOLOv11 Nano trained to **95.5% mAP@50**, served through Streamlit and Power BI. |
 | **Jun – Jul 2025** | **AI/ML Intern**<br/>Edunet Foundation (AICTE × Microsoft) | Four-week programme on AI/ML. Built a supervised model that predicts cricket match outcomes. |
 
 <p align="center"><img src="assets/divider.svg" width="860" alt=""/></p>
