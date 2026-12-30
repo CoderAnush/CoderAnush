@@ -1,4 +1,4 @@
-<!-- Profile README for CoderAnush. Accent colour: #FF7A18 on dark. -->
+<!-- Profile README for anushramesh. Accent colour: #FF7A18 on dark. -->
 
 <p align="center">
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&section=header&text=Anush%20Ramesh&fontSize=62&fontColor=ffffff&fontAlignY=38&color=0:0d1117,60:3a1d0a,100:FF7A18&desc=AI%2FML%20%C2%B7%20Agentic%20AI%20%C2%B7%20Generative%20AI%20%C2%B7%20Software%20Engineering%20%C2%B7%20Cloud&descSize=19&descAlignY=60&descColor=ffd7b5&animation=fadeIn" alt="Anush Ramesh" />
@@ -12,7 +12,7 @@
   <a href="https://anushramesh.netlify.app"><img src="https://img.shields.io/badge/Portfolio-FF7A18?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/anushramesh07"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
   <a href="mailto:anushramesh2023@gmail.com"><img src="https://img.shields.io/badge/Email-30363D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://hits.sh/github.com/CoderAnush.svg?style=for-the-badge&label=PROFILE+VIEWS&color=FF7A18&labelColor=161b22" alt="Profile views"/>
+  <img src="https://hits.sh/github.com/anushramesh.svg?style=for-the-badge&label=PROFILE+VIEWS&color=FF7A18&labelColor=161b22" alt="Profile views"/>
 </p>
 
 <p align="center"><img src="assets/hero-terminal.svg" width="860" alt="Terminal intro"/></p>
@@ -121,8 +121,8 @@ const anush = {
 
 | Project | What it is |
 |---|---|
-| [**RepoMind**](https://github.com/CoderAnush/RepoMind) &nbsp;[![live](https://img.shields.io/badge/live-demo-FF7A18?style=flat-square&labelColor=161b22)](https://repomind-beige.vercel.app) | AI code-intelligence platform. Ingests a GitHub repo, parses its AST, and uses RAG with multi-agent workflows to generate docs, architecture diagrams and quality scorecards, with semantic code search and chat. <br/>`Python` `FastAPI` `React` `PostgreSQL` `Qdrant` `LangGraph` |
-| [**AssessIQ**](https://github.com/CoderAnush/AssessIQ-) &nbsp;[![live](https://img.shields.io/badge/live-demo-FF7A18?style=flat-square&labelColor=161b22)](https://assessiq-ai.streamlit.app) | Conversational recommender that finds the right SHL assessments through a clarifying dialogue. Built as an SHL AI Intern take-home. <br/>`Python` `FastAPI` `Streamlit` |
+| [**RepoMind**](https://github.com/anushramesh/RepoMind) &nbsp;[![live](https://img.shields.io/badge/live-demo-FF7A18?style=flat-square&labelColor=161b22)](https://repomind-beige.vercel.app) | AI code-intelligence platform. Ingests a GitHub repo, parses its AST, and uses RAG with multi-agent workflows to generate docs, architecture diagrams and quality scorecards, with semantic code search and chat. <br/>`Python` `FastAPI` `React` `PostgreSQL` `Qdrant` `LangGraph` |
+| [**AssessIQ**](https://github.com/anushramesh/AssessIQ-) &nbsp;[![live](https://img.shields.io/badge/live-demo-FF7A18?style=flat-square&labelColor=161b22)](https://assessiq-ai.streamlit.app) | Conversational recommender that finds the right SHL assessments through a clarifying dialogue. Built as an SHL AI Intern take-home. <br/>`Python` `FastAPI` `Streamlit` |
 
 </details>
 
@@ -132,9 +132,9 @@ const anush = {
 
 | Project | What it is |
 |---|---|
-| [**Biomedical Waste Segregation**](https://github.com/CoderAnush/AI-BASED-MEDICAL-WASTE-SEGREGATION-MONITORING-SYSTEM-FOR-MULTI-SPECIALITY-HOSPITALS) | Overhead camera plus YOLOv11 detects 8 kinds of biomedical waste and recommends the correct disposal bin. Every detection is logged for Power BI. **95.5% mAP@50, 91.4% precision, 95.4% recall.** <br/>`YOLOv11` `OpenCV` `Streamlit` `Power BI` |
-| [**Gas and Smoke Early Warning**](https://github.com/CoderAnush/OPENLAB-PROJECT) | A Random Forest trained on 28,000+ sensor readings warns early about gas and smoke. An STM32 streams over UART and acts on the model's commands, but keeps its own hard safety limits if the PC goes down. <br/>`STM32` `FastAPI` `React` `scikit-learn` |
-| [**IoT Hazard Monitoring and Fire Suppression**](https://github.com/CoderAnush/IoT-Based-Indoor-Hazard-Monitoring-and-Automated-Fire-Suppression-System-Using-MQTT) | A distributed industrial IoT system. Sensor nodes publish over MQTT, severity is classified, water availability is verified, and suppression triggers automatically, with a manual-override dashboard. <br/>`MQTT` `ESP32` `JavaScript` |
+| [**Biomedical Waste Segregation**](https://github.com/anushramesh/AI-BASED-MEDICAL-WASTE-SEGREGATION-MONITORING-SYSTEM-FOR-MULTI-SPECIALITY-HOSPITALS) | Overhead camera plus YOLOv11 detects 8 kinds of biomedical waste and recommends the correct disposal bin. Every detection is logged for Power BI. **95.5% mAP@50, 91.4% precision, 95.4% recall.** <br/>`YOLOv11` `OpenCV` `Streamlit` `Power BI` |
+| [**Gas and Smoke Early Warning**](https://github.com/anushramesh/OPENLAB-PROJECT) | A Random Forest trained on 28,000+ sensor readings warns early about gas and smoke. An STM32 streams over UART and acts on the model's commands, but keeps its own hard safety limits if the PC goes down. <br/>`STM32` `FastAPI` `React` `scikit-learn` |
+| [**IoT Hazard Monitoring and Fire Suppression**](https://github.com/anushramesh/IoT-Based-Indoor-Hazard-Monitoring-and-Automated-Fire-Suppression-System-Using-MQTT) | A distributed industrial IoT system. Sensor nodes publish over MQTT, severity is classified, water availability is verified, and suppression triggers automatically, with a manual-override dashboard. <br/>`MQTT` `ESP32` `JavaScript` |
 
 </details>
 
@@ -144,8 +144,8 @@ const anush = {
 
 | Project | What it is |
 |---|---|
-| [**PSO-Optimised PID Controller**](https://github.com/CoderAnush/PSO-Optimized-PID-Controller-for-DC-Motor-Speed-Control) | Particle Swarm Optimisation tunes PID gains for DC-motor speed tracking. Full simulation, ISE/IAE/overshoot metrics, a desktop GUI, disturbance tests and reproducible experiments. <br/>`Python` |
-| [**PSO Random Forest Tuning**](https://github.com/CoderAnush/PSO-Based-Random-Forest-Hyperparameter-Optimization) | Compares default settings, random search and PSO for Random Forest hyperparameters across Iris, Digits and Heart-disease data. <br/>`Python` `scikit-learn` |
+| [**PSO-Optimised PID Controller**](https://github.com/anushramesh/PSO-Optimized-PID-Controller-for-DC-Motor-Speed-Control) | Particle Swarm Optimisation tunes PID gains for DC-motor speed tracking. Full simulation, ISE/IAE/overshoot metrics, a desktop GUI, disturbance tests and reproducible experiments. <br/>`Python` |
+| [**PSO Random Forest Tuning**](https://github.com/anushramesh/PSO-Based-Random-Forest-Hyperparameter-Optimization) | Compares default settings, random search and PSO for Random Forest hyperparameters across Iris, Digits and Heart-disease data. <br/>`Python` `scikit-learn` |
 
 </details>
 
@@ -153,9 +153,9 @@ const anush = {
 
 | Project | What it is |
 |---|---|
-| [**Tacktixs**](https://github.com/CoderAnush/Tacktixs) | A chess engine in Rust with two modes. **Engine mode** recommends the objectively strongest move with an NNUE evaluator over UCI. **Human mode** recommends the best *practical* move for a player of a given rating, using an opponent model trained on the Lichess open database. Engine strength is reported as a measured rating against anchor engines, not as a marketing claim. <br/>`Rust` `NNUE` `UCI` |
+| [**Tacktixs**](https://github.com/anushramesh/Tacktixs) | A chess engine in Rust with two modes. **Engine mode** recommends the objectively strongest move with an NNUE evaluator over UCI. **Human mode** recommends the best *practical* move for a player of a given rating, using an opponent model trained on the Lichess open database. Engine strength is reported as a measured rating against anchor engines, not as a marketing claim. <br/>`Rust` `NNUE` `UCI` |
 
-<sub>Also on my profile: daily problem-solving in [LeetCode](https://github.com/CoderAnush/LEETCODE-SOLUTIONS), [CodeForces](https://github.com/CoderAnush/CodeForces) and the [Striver A2Z DSA sheet](https://github.com/CoderAnush/Striver-A2Z-DSA-SHEET).</sub>
+<sub>Also on my profile: daily problem-solving in [LeetCode](https://github.com/anushramesh/LEETCODE-SOLUTIONS), [CodeForces](https://github.com/anushramesh/CodeForces) and the [Striver A2Z DSA sheet](https://github.com/anushramesh/Striver-A2Z-DSA-SHEET).</sub>
 
 <p align="center"><img src="assets/divider.svg" width="860" alt=""/></p>
 
@@ -165,24 +165,24 @@ const anush = {
   <tr>
     <td>
       <a href="https://git.io/streak-stats">
-        <img src="https://streak-stats.demolab.com?user=CoderAnush&theme=dark&background=0D1117&border=30363D&ring=FF7A18&fire=FF7A18&currStreakLabel=FF7A18&height=195" alt="GitHub streak" height="195"/>
+        <img src="https://streak-stats.demolab.com?user=anushramesh&theme=dark&background=0D1117&border=30363D&ring=FF7A18&fire=FF7A18&currStreakLabel=FF7A18&height=195" alt="GitHub streak" height="195"/>
       </a>
     </td>
     <td>
-      <img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=CoderAnush&layout=compact&hide_border=false&border_color=30363D&bg_color=0D1117&title_color=FF7A18&text_color=C9D1D9&langs_count=8&hide=jupyter%20notebook,css" alt="Top languages" height="195"/>
+      <img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=anushramesh&layout=compact&hide_border=false&border_color=30363D&bg_color=0D1117&title_color=FF7A18&text_color=C9D1D9&langs_count=8&hide=jupyter%20notebook,css" alt="Top languages" height="195"/>
     </td>
   </tr>
 </table>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=CoderAnush&bg_color=0d1117&color=FF7A18&line=FF7A18&point=FFFFFF&area=true&area_color=FF7A18&hide_border=true&custom_title=Contribution%20Graph" alt="Contribution graph" />
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=anushramesh&bg_color=0d1117&color=FF7A18&line=FF7A18&point=FFFFFF&area=true&area_color=FF7A18&hide_border=true&custom_title=Contribution%20Graph" alt="Contribution graph" />
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CoderAnush/CoderAnush/output/github-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CoderAnush/CoderAnush/output/github-snake.svg" />
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/CoderAnush/CoderAnush/output/github-snake-dark.svg" width="100%" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/anushramesh/anushramesh/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/anushramesh/anushramesh/output/github-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/anushramesh/anushramesh/output/github-snake-dark.svg" width="100%" />
   </picture>
 </p>
 
