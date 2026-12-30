@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="160" viewBox="0 0 240 160" role="img" aria-label="neural net">
+  <defs></defs>
+  <rect x="1" y="1" width="238" height="158" rx="14" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <line x1="40" y1="40" x2="95" y2="30" stroke="#30363d" stroke-width="1"/>
+  <line x1="40" y1="40" x2="95" y2="60" stroke="#30363d" stroke-width="1"/>
+  <line x1="40" y1="40" x2="95" y2="90" stroke="#30363d" stroke-width="1"/>
+  <line x1="40" y1="40" x2="95" y2="120" stroke="#30363d" stroke-width="1"/>
+  <line x1="40" y1="70" x2="95" y2="30" stroke="#30363d" stroke-width="1"/>
+  <line x1="40" y1="70" x2="95" y2="60" stroke="#30363d" stroke-width="1"/>
+  <line x1="40" y1="70" x2="95" y2="90" stroke="#30363d" stroke-width="1"/>
+  <line x1="40" y1="70" x2="95" y2="120" stroke="#30363d" stroke-width="1"/>
+  <line x1="40" y1="100" x2="95" y2="30" stroke="#30363d" stroke-width="1"/>
+  <line x1="40" y1="100" x2="95" y2="60" stroke="#30363d" stroke-width="1"/>
+  <line x1="40" y1="100" x2="95" y2="90" stroke="#30363d" stroke-width="1"/>
+  <line x1="40" y1="100" x2="95" y2="120" stroke="#30363d" stroke-width="1"/>
+  <line x1="95" y1="30" x2="150" y2="40" stroke="#30363d" stroke-width="1"/>
+  <line x1="95" y1="30" x2="150" y2="70" stroke="#30363d" stroke-width="1"/>
+  <line x1="95" y1="30" x2="150" y2="100" stroke="#30363d" stroke-width="1"/>
+  <line x1="95" y1="60" x2="150" y2="40" stroke="#30363d" stroke-width="1"/>
+  <line x1="95" y1="60" x2="150" y2="70" stroke="#30363d" stroke-width="1"/>
+  <line x1="95" y1="60" x2="150" y2="100" stroke="#30363d" stroke-width="1"/>
+  <line x1="95" y1="90" x2="150" y2="40" stroke="#30363d" stroke-width="1"/>
+  <line x1="95" y1="90" x2="150" y2="70" stroke="#30363d" stroke-width="1"/>
+  <line x1="95" y1="90" x2="150" y2="100" stroke="#30363d" stroke-width="1"/>
+  <line x1="95" y1="120" x2="150" y2="40" stroke="#30363d" stroke-width="1"/>
+  <line x1="95" y1="120" x2="150" y2="70" stroke="#30363d" stroke-width="1"/>
+  <line x1="95" y1="120" x2="150" y2="100" stroke="#30363d" stroke-width="1"/>
+  <line x1="150" y1="40" x2="205" y2="70" stroke="#30363d" stroke-width="1"/>
+  <line x1="150" y1="70" x2="205" y2="70" stroke="#30363d" stroke-width="1"/>
+  <line x1="150" y1="100" x2="205" y2="70" stroke="#30363d" stroke-width="1"/>
+  <circle cx="40" cy="40" r="6" fill="#161b22" stroke="#FF7A18" stroke-width="1.5"><animate attributeName="fill" values="#161b22;#FF7A18;#161b22" dur="2.4s" begin="0.00s" repeatCount="indefinite"/><animate attributeName="r" values="5;8;5" dur="2.4s" begin="0.00s" repeatCount="indefinite"/></circle>
+  <circle cx="40" cy="70" r="6" fill="#161b22" stroke="#FF7A18" stroke-width="1.5"><animate attributeName="fill" values="#161b22;#FF7A18;#161b22" dur="2.4s" begin="0.12s" repeatCount="indefinite"/><animate attributeName="r" values="5;8;5" dur="2.4s" begin="0.12s" repeatCount="indefinite"/></circle>
+  <circle cx="40" cy="100" r="6" fill="#161b22" stroke="#FF7A18" stroke-width="1.5"><animate attributeName="fill" values="#161b22;#FF7A18;#161b22" dur="2.4s" begin="0.24s" repeatCount="indefinite"/><animate attributeName="r" values="5;8;5" dur="2.4s" begin="0.24s" repeatCount="indefinite"/></circle>
+  <circle cx="95" cy="30" r="6" fill="#161b22" stroke="#FF7A18" stroke-width="1.5"><animate attributeName="fill" values="#161b22;#FF7A18;#161b22" dur="2.4s" begin="0.50s" repeatCount="indefinite"/><animate attributeName="r" values="5;8;5" dur="2.4s" begin="0.50s" repeatCount="indefinite"/></circle>
+  <circle cx="95" cy="60" r="6" fill="#161b22" stroke="#FF7A18" stroke-width="1.5"><animate attributeName="fill" values="#161b22;#FF7A18;#161b22" dur="2.4s" begin="0.62s" repeatCount="indefinite"/><animate attributeName="r" values="5;8;5" dur="2.4s" begin="0.62s" repeatCount="indefinite"/></circle>
+  <circle cx="95" cy="90" r="6" fill="#161b22" stroke="#FF7A18" stroke-width="1.5"><animate attributeName="fill" values="#161b22;#FF7A18;#161b22" dur="2.4s" begin="0.74s" repeatCount="indefinite"/><animate attributeName="r" values="5;8;5" dur="2.4s" begin="0.74s" repeatCount="indefinite"/></circle>
+  <circle cx="95" cy="120" r="6" fill="#161b22" stroke="#FF7A18" stroke-width="1.5"><animate attributeName="fill" values="#161b22;#FF7A18;#161b22" dur="2.4s" begin="0.86s" repeatCount="indefinite"/><animate attributeName="r" values="5;8;5" dur="2.4s" begin="0.86s" repeatCount="indefinite"/></circle>
+  <circle cx="150" cy="40" r="6" fill="#161b22" stroke="#FF7A18" stroke-width="1.5"><animate attributeName="fill" values="#161b22;#FF7A18;#161b22" dur="2.4s" begin="1.00s" repeatCount="indefinite"/><animate attributeName="r" values="5;8;5" dur="2.4s" begin="1.00s" repeatCount="indefinite"/></circle>
+  <circle cx="150" cy="70" r="6" fill="#161b22" stroke="#FF7A18" stroke-width="1.5"><animate attributeName="fill" values="#161b22;#FF7A18;#161b22" dur="2.4s" begin="1.12s" repeatCount="indefinite"/><animate attributeName="r" values="5;8;5" dur="2.4s" begin="1.12s" repeatCount="indefinite"/></circle>
+  <circle cx="150" cy="100" r="6" fill="#161b22" stroke="#FF7A18" stroke-width="1.5"><animate attributeName="fill" values="#161b22;#FF7A18;#161b22" dur="2.4s" begin="1.24s" repeatCount="indefinite"/><animate attributeName="r" values="5;8;5" dur="2.4s" begin="1.24s" repeatCount="indefinite"/></circle>
+  <circle cx="205" cy="70" r="6" fill="#161b22" stroke="#FF7A18" stroke-width="1.5"><animate attributeName="fill" values="#161b22;#FF7A18;#161b22" dur="2.4s" begin="1.50s" repeatCount="indefinite"/><animate attributeName="r" values="5;8;5" dur="2.4s" begin="1.50s" repeatCount="indefinite"/></circle>
+  <text x="120.0" y="148" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="12" fill="#8b949e">neural net</text>
+</svg>

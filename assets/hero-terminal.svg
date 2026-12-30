@@ -34,7 +34,7 @@
     </g>
     <g opacity="0">
       <animate attributeName="opacity" from="0" to="1" begin="3.2s" dur="0.01s" fill="freeze"/>
-      <text x="50" y="174" fill="#79c0ff">AI/ML  ·  Generative AI  ·  Edge Computing  ·  Cloud</text>
+      <text x="50" y="174" fill="#79c0ff">Agentic AI  ·  RAG  ·  Computer Vision  ·  Edge ML</text>
     </g>
 
     <!-- line 3 -->
