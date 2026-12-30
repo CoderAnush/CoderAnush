@@ -165,6 +165,14 @@ const anush = {
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=CoderAnush&bg_color=0d1117&color=FF7A18&line=FF7A18&point=FFFFFF&area=true&area_color=FF7A18&hide_border=true&custom_title=Contribution%20Graph" alt="Contribution graph" />
 </p>
 
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/CoderAnush/CoderAnush/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/CoderAnush/CoderAnush/output/github-snake.svg" />
+    <img alt="Contribution snake" src="https://raw.githubusercontent.com/CoderAnush/CoderAnush/output/github-snake-dark.svg" width="100%" />
+  </picture>
+</p>
+
 <p align="center"><img src="assets/divider.svg" width="860" alt=""/></p>
 
 ## 🏏 Quotes I work by
