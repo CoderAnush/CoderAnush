@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="860" height="250" viewBox="0 0 860 250" role="img" aria-label="Terminal: whoami, focus, status">
+  <defs>
+    <linearGradient id="bar" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#161b22"/>
+      <stop offset="1" stop-color="#1c2230"/>
+    </linearGradient>
+  </defs>
+
+  <!-- window -->
+  <rect x="1" y="1" width="858" height="248" rx="12" fill="#0d1117" stroke="#30363d" stroke-width="2"/>
+  <path d="M1 13a12 12 0 0 1 12-12h834a12 12 0 0 1 12 12v31H1z" fill="url(#bar)"/>
+  <circle cx="26" cy="23" r="7" fill="#ff5f56"/>
+  <circle cx="50" cy="23" r="7" fill="#ffbd2e"/>
+  <circle cx="74" cy="23" r="7" fill="#27c93f"/>
+  <text x="430" y="28" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="13" fill="#8b949e">anush@amrita: ~/profile</text>
+
+  <g font-family="ui-monospace,SFMono-Regular,Consolas,Menlo,monospace" font-size="19">
+    <!-- line 1 -->
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" begin="0.4s" dur="0.01s" fill="freeze"/>
+      <text x="28" y="86" fill="#FF7A18">$</text>
+      <text x="50" y="86" fill="#c9d1d9">whoami</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" begin="1.2s" dur="0.01s" fill="freeze"/>
+      <text x="50" y="112" fill="#7ee787">Anush Ramesh  ·  B.Tech ECE @ Amrita (2027)</text>
+    </g>
+
+    <!-- line 2 -->
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" begin="2.4s" dur="0.01s" fill="freeze"/>
+      <text x="28" y="148" fill="#FF7A18">$</text>
+      <text x="50" y="148" fill="#c9d1d9">cat focus.txt</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" begin="3.2s" dur="0.01s" fill="freeze"/>
+      <text x="50" y="174" fill="#79c0ff">AI/ML  ·  Generative AI  ·  Edge Computing  ·  Cloud</text>
+    </g>
+
+    <!-- line 3 -->
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" begin="4.4s" dur="0.01s" fill="freeze"/>
+      <text x="28" y="210" fill="#FF7A18">$</text>
+      <text x="50" y="210" fill="#c9d1d9">./status --now</text>
+    </g>
+    <g opacity="0">
+      <animate attributeName="opacity" from="0" to="1" begin="5.2s" dur="0.01s" fill="freeze"/>
+      <text x="50" y="236" fill="#d2a8ff">building Tacktixs, a chess engine in Rust</text>
+    </g>
+
+    <!-- blinking cursor -->
+    <rect x="590" y="222" width="11" height="19" fill="#FF7A18" opacity="0">
+      <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.01;0.5;0.51" dur="1s" begin="5.6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

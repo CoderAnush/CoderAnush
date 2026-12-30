@@ -1,124 +1,171 @@
-<h1 align="center">👋 Hey there, I'm Anush Ramesh</h1>
-<h3 align="center">AI Engineer | ML Developer | Full-Stack Builder 🚀</h3>
+<!-- Profile README for CoderAnush. Accent colour: #FF7A18 on dark. -->
 
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=CoderAnush&style=flat-square&color=blue" alt="Profile Views" />
-</p>
-
----
-
-## 🧠 About Me
-
-- 🎯 Focused on **Artificial Intelligence, Machine Learning & Full-Stack Systems**
-- 💻 Building real-world AI-powered applications
-- 🚀 Passionate about scalable systems & production-ready ML
-- 📈 Consistently learning, building & shipping projects
-
----
-
-## 🛠️ Tech Stack
-
-### 🧪 Languages
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat&logo=typescript&logoColor=white)
-
----
-
-### 🧱 Frontend
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=nextdotjs&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=flat&logo=tailwind-css&logoColor=white)
-
----
-
-### 🔧 Backend & APIs
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white)
-
----
-
-### 🗄️ Databases
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=flat&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-D82C20?style=flat&logo=redis&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-FFCB2B?style=flat&logo=firebase&logoColor=black)
-
----
-
-### 🧠 AI & Machine Learning
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging_Face-FF6F00?style=flat&logo=huggingface&logoColor=white)
-
----
-
-### ☁️ Cloud & DevOps
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Microsoft Azure](https://img.shields.io/badge/Azure-0089D6?style=flat&logo=microsoftazure&logoColor=white)
-![Google Cloud](https://img.shields.io/badge/Google_Cloud-4285F4?style=flat&logo=googlecloud&logoColor=white)
-
----
-
-## 🚀 Featured Projects
-
-- 🧠 **ML-PROJECT** – Cricket match prediction ML model  
-- 🤖 **LEETCODE-SOLUTIONS** – Daily coding challenge solutions  
-- 🎬 **MOVIE-RECOMMENDATION-SYSTEM** – Intelligent recommendation engine  
-- 🪨 **LIVE SIGN LANGUAGE TRANSCRIPTION SYSTEM** – Computer Vision based translation  
-- 📦 **Sprig** – Restaurant & food delivery management system  
-
-👉 Explore all repositories:  
-https://github.com/CoderAnush?tab=repositories
-
----
-
-## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=CoderAnush&show_icons=true&theme=tokyonight" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&section=header&text=Anush%20Ramesh&fontSize=62&fontColor=ffffff&fontAlignY=38&color=0:0d1117,60:3a1d0a,100:FF7A18&desc=AI%2FML%20%C2%B7%20Generative%20AI%20%C2%B7%20Software%20Engineering%20%C2%B7%20Cloud&descSize=19&descAlignY=60&descColor=ffd7b5&animation=fadeIn" alt="Anush Ramesh" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=CoderAnush&theme=tokyonight" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=2600&pause=900&color=FF7A18&center=true&vCenter=true&width=820&height=40&lines=I+build+AI+systems+that+actually+ship;Computer+vision+%C2%B7+RAG+%C2%B7+Multi-agent+workflows;Models+that+run+on+edge+hardware+too;Currently+building+a+chess+engine+in+Rust" alt="Typing animation" />
 </p>
-
----
-
-## 📫 Connect With Me
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/anushramesh07" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-
-  <a href="mailto:anushramesh2023@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-
-  <a href="https://instagram.com/itzz_anush_7" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
-  </a>
+  <a href="https://anushramesh.netlify.app"><img src="https://img.shields.io/badge/Portfolio-FF7A18?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/anushramesh07"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:anushramesh2023@gmail.com"><img src="https://img.shields.io/badge/Email-30363D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=CoderAnush&style=for-the-badge&color=FF7A18&labelColor=161b22&label=PROFILE+VIEWS" alt="Profile views"/>
 </p>
 
----
+<p align="center"><img src="assets/hero-terminal.svg" width="860" alt="Terminal intro"/></p>
 
-## 🎯 Current Focus
+<p align="center"><img src="assets/divider.svg" width="860" alt=""/></p>
 
-- ⚡ Building AI-powered real-world systems  
-- 📚 Advancing in Deep Learning & Scalable ML  
-- 🧩 Designing production-ready full-stack applications  
-- ☁️ Mastering cloud deployment & DevOps  
+## 👋 About me
 
----
+<table>
+<tr>
+<td width="55%" valign="top">
 
-## 🏏 Favourite Quote
+```javascript
+const anush = {
+  education: "B.Tech, Electrical & Computer Engineering",
+  university: "Amrita Vishwa Vidyapeetham, Coimbatore",
+  graduating: 2027,
+  currentRole: "AI & Edge Computing Intern @ Larsen & Toubro",
+  focus: ["Computer Vision", "RAG & Agents", "Edge ML"],
+  buildsWith: ["Python", "FastAPI", "PyTorch", "React"],
+  philosophy: "Let the work speak when the time comes."
+};
+```
 
-> **“Till the full stop doesn’t come, the sentence is not complete.”**  
-> — MS Dhoni
+</td>
+<td width="45%" valign="top">
 
----
+**What I do**
 
-### ⭐ If you like my work, consider giving a star to my repositories!
+- 🔭 Build end-to-end AI systems: data, model, API, dashboard, deploy
+- 👁️ Computer vision that runs on a real camera feed (YOLOv11, 95.5% mAP@50)
+- 🧠 RAG and multi-agent workflows (LangGraph) over real codebases
+- 🔌 Put ML on microcontrollers (STM32, ESP32) for safety-critical alerts
+- ♟️ Right now: a Rust chess engine with a human-rating-aware mode
+
+</td>
+</tr>
+</table>
+
+<p align="center"><img src="assets/divider.svg" width="860" alt=""/></p>
+
+## 🛠️ Tech stack
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=py,c,cpp,rust,ts,js,react,nextjs,tailwind,fastapi,postgres,pytorch,tensorflow,opencv,docker,linux,aws,vercel,netlify,git,github,arduino,raspberrypi,vscode&perline=12&theme=dark" alt="Tech stack icons"/>
+  <br/><br/>
+  <img src="https://img.shields.io/badge/YOLOv11-FF7A18?style=flat-square&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
+  <img src="https://img.shields.io/badge/RAG-30363D?style=flat-square&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
+  <img src="https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Roboflow-6706CE?style=flat-square&logoColor=white"/>
+</div>
+
+<p align="center"><img src="assets/divider.svg" width="860" alt=""/></p>
+
+## 💼 Experience
+
+| | Role | What I did |
+|---|---|---|
+| **Jun 2026** | **AI & Edge Computing Intern**<br/>Larsen & Toubro, Chennai | Led a 4-person team. Built a biomedical-waste classifier end to end: a 9,124-image dataset in Roboflow, YOLOv11 Nano trained to **95.5% mAP@50**, served through Streamlit and Power BI. |
+| **Jun – Jul 2025** | **AI/ML Intern**<br/>Edunet Foundation (AICTE × Microsoft) | Four-week programme on AI/ML. Built a supervised model that predicts cricket match outcomes. |
+
+<p align="center"><img src="assets/divider.svg" width="860" alt=""/></p>
+
+## 🚀 Shipped
+
+<details open>
+<summary><b>🤖 AI systems and agents</b></summary>
+<br/>
+
+| Project | What it is |
+|---|---|
+| [**RepoMind**](https://github.com/CoderAnush/RepoMind) &nbsp;[![live](https://img.shields.io/badge/live-demo-FF7A18?style=flat-square&labelColor=161b22)](https://repomind-beige.vercel.app) | AI code-intelligence platform. Ingests a GitHub repo, parses its AST, and uses RAG with multi-agent workflows to generate docs, architecture diagrams and quality scorecards, with semantic code search and chat. <br/>`Python` `FastAPI` `React` `PostgreSQL` `Qdrant` `LangGraph` |
+| [**AssessIQ**](https://github.com/CoderAnush/AssessIQ-) &nbsp;[![live](https://img.shields.io/badge/live-demo-FF7A18?style=flat-square&labelColor=161b22)](https://assessiq-ai.streamlit.app) | Conversational recommender that finds the right SHL assessments through a clarifying dialogue. Built as an SHL AI Intern take-home. <br/>`Python` `FastAPI` `Streamlit` |
+
+</details>
+
+<details open>
+<summary><b>👁️ Computer vision and edge ML</b></summary>
+<br/>
+
+| Project | What it is |
+|---|---|
+| [**Biomedical Waste Segregation**](https://github.com/CoderAnush/AI-BASED-MEDICAL-WASTE-SEGREGATION-MONITORING-SYSTEM-FOR-MULTI-SPECIALITY-HOSPITALS) | Overhead camera plus YOLOv11 detects 8 kinds of biomedical waste and recommends the correct disposal bin. Every detection is logged for Power BI. **95.5% mAP@50, 91.4% precision, 95.4% recall.** <br/>`YOLOv11` `OpenCV` `Streamlit` `Power BI` |
+| [**Gas and Smoke Early Warning**](https://github.com/CoderAnush/OPENLAB-PROJECT) | A Random Forest trained on 28,000+ sensor readings warns early about gas and smoke. An STM32 streams over UART and acts on the model's commands, but keeps its own hard safety limits if the PC goes down. <br/>`STM32` `FastAPI` `React` `scikit-learn` |
+| [**IoT Hazard Monitoring and Fire Suppression**](https://github.com/CoderAnush/IoT-Based-Indoor-Hazard-Monitoring-and-Automated-Fire-Suppression-System-Using-MQTT) | A distributed industrial IoT system. Sensor nodes publish over MQTT, severity is classified, water availability is verified, and suppression triggers automatically, with a manual-override dashboard. <br/>`MQTT` `ESP32` `JavaScript` |
+
+</details>
+
+<details open>
+<summary><b>🧪 Optimisation and research</b></summary>
+<br/>
+
+| Project | What it is |
+|---|---|
+| [**PSO-Optimised PID Controller**](https://github.com/CoderAnush/PSO-Optimized-PID-Controller-for-DC-Motor-Speed-Control) | Particle Swarm Optimisation tunes PID gains for DC-motor speed tracking. Full simulation, ISE/IAE/overshoot metrics, a desktop GUI, disturbance tests and reproducible experiments. <br/>`Python` |
+| [**PSO Random Forest Tuning**](https://github.com/CoderAnush/PSO-Based-Random-Forest-Hyperparameter-Optimization) | Compares default settings, random search and PSO for Random Forest hyperparameters across Iris, Digits and Heart-disease data. <br/>`Python` `scikit-learn` |
+
+</details>
+
+### 🚧 Building now
+
+| Project | Status |
+|---|---|
+| [**Tacktixs**](https://github.com/CoderAnush/Tacktixs) | A chess engine in Rust with two modes. **Engine mode** recommends the objectively strongest move with an NNUE evaluator over UCI. **Human mode** recommends the best *practical* move for a player of a given rating, using an opponent model trained on the Lichess open database. Engine strength is reported as a measured rating against anchor engines, not as a marketing claim. <br/>![status](https://img.shields.io/badge/status-implementation_starting-FF7A18?style=flat-square&labelColor=161b22) `Rust` |
+
+<sub>Also on my profile: daily problem-solving in [LeetCode](https://github.com/CoderAnush/LEETCODE-SOLUTIONS), [CodeForces](https://github.com/CoderAnush/CodeForces) and the [Striver A2Z DSA sheet](https://github.com/CoderAnush/Striver-A2Z-DSA-SHEET).</sub>
+
+<p align="center"><img src="assets/divider.svg" width="860" alt=""/></p>
+
+## 📊 GitHub stats
+
+<table align="center">
+  <tr>
+    <td>
+      <a href="https://git.io/streak-stats">
+        <img src="https://streak-stats.demolab.com?user=CoderAnush&theme=dark&background=0D1117&border=30363D&ring=FF7A18&fire=FF7A18&currStreakLabel=FF7A18&height=195" alt="GitHub streak" height="195"/>
+      </a>
+    </td>
+    <td>
+      <img src="https://github-readme-stats-fast.vercel.app/api/top-langs?username=CoderAnush&layout=compact&hide_border=false&border_color=30363D&bg_color=0D1117&title_color=FF7A18&text_color=C9D1D9&langs_count=8" alt="Top languages" height="195"/>
+    </td>
+  </tr>
+</table>
+
+<p align="center"><img src="assets/divider.svg" width="860" alt=""/></p>
+
+## 🏏 Quotes I work by
+
+<table align="center">
+  <tr>
+    <td align="center">
+      <h3><em>"The process is more important than the results."</em></h3>
+      <sub>— MS Dhoni</sub>
+      <br/><br/>
+      <h3><em>"Let the work speak when the time comes."</em></h3>
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3600&pause=1600&color=8B949E&center=true&vCenter=true&width=760&height=34&lines=%22Till+the+full+stop+doesn%27t+come%2C+the+sentence+is+not+complete.%22+%E2%80%94+MS+Dhoni;%22The+process+is+more+important+than+the+results.%22+%E2%80%94+MS+Dhoni;%22Let+the+work+speak+when+the+time+comes.%22" alt="Rotating quotes" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:0d1117,60:3a1d0a,100:FF7A18" alt="" />
+</p>
+
+<p align="center"><sub>If something here is useful to you, a ⭐ on the repo means a lot.</sub></p>
