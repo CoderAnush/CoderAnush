@@ -95,15 +95,15 @@ const anush = {
 </tr>
 <tr>
 <td width="170"><b>🗄️ Databases & queues</b></td>
-<td><img src="https://skillicons.dev/icons?theme=dark&perline=14&i=postgres,supabase,sqlite,redis,elasticsearch,kafka" height="44" alt="postgres,supabase,sqlite,redis,elasticsearch,kafka"/> <img src="https://img.shields.io/badge/Qdrant_(vector_DB)-DC244C?style=flat-square" alt="Qdrant (vector DB)"/> <img src="https://img.shields.io/badge/Alembic-30363D?style=flat-square" alt="Alembic"/></td>
+<td><img src="https://skillicons.dev/icons?theme=dark&perline=14&i=postgres,supabase,sqlite,redis,elasticsearch" height="44" alt="postgres,supabase,sqlite,redis,elasticsearch"/> <img src="https://img.shields.io/badge/Qdrant_(vector_DB)-DC244C?style=flat-square" alt="Qdrant (vector DB)"/> <img src="https://img.shields.io/badge/Alembic-30363D?style=flat-square" alt="Alembic"/></td>
 </tr>
 <tr>
 <td width="170"><b>📊 Data engineering</b></td>
-<td><img src="https://img.shields.io/badge/Polars-CD792C?style=flat-square&logo=polars&logoColor=white" alt="Polars"/> <img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black" alt="DuckDB"/> <img src="https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white" alt="Apache Spark"/> <img src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Apache Airflow"/></td>
+<td><img src="https://img.shields.io/badge/Polars-CD792C?style=flat-square&logo=polars&logoColor=white" alt="Polars"/> <img src="https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black" alt="DuckDB"/> <img src="https://img.shields.io/badge/Apache_Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white" alt="Apache Airflow"/></td>
 </tr>
 <tr>
 <td width="170"><b>☁️ Cloud & DevOps</b></td>
-<td><img src="https://skillicons.dev/icons?theme=dark&perline=14&i=aws,docker,linux,vercel,netlify,githubactions,kubernetes,terraform,grafana,prometheus" height="44" alt="aws,docker,linux,vercel,netlify,githubactions,kubernetes,terraform,grafana,prometheus"/> <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square" alt="Render"/></td>
+<td><img src="https://skillicons.dev/icons?theme=dark&perline=14&i=aws,docker,linux,vercel,netlify,githubactions,kubernetes,grafana,prometheus" height="44" alt="aws,docker,linux,vercel,netlify,githubactions,kubernetes,grafana,prometheus"/> <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square" alt="Render"/></td>
 </tr>
 <tr>
 <td width="170"><b>🧪 Testing & quality</b></td>
