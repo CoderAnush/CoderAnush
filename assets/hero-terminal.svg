@@ -23,7 +23,7 @@
     </g>
     <g opacity="0">
       <animate attributeName="opacity" from="0" to="1" begin="1.2s" dur="0.01s" fill="freeze"/>
-      <text x="50" y="112" fill="#7ee787">Anush Ramesh  ·  B.Tech ECE @ Amrita (2027)</text>
+      <text x="50" y="112" fill="#7ee787">Anush Ramesh  ·  B.Tech ELC @ Amrita (2027)</text>
     </g>
 
     <!-- line 2 -->

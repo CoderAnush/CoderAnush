@@ -11,9 +11,7 @@
 <p align="center">
   <a href="https://anushramesh.netlify.app"><img src="https://img.shields.io/badge/Portfolio-FF7A18?style=for-the-badge&logo=netlify&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/anushramesh07"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:anushramesh2023@gmail.com"><img src="https://img.shields.io/badge/Email-30363D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  <img src="https://komarev.com/ghpvc/?username=CoderAnush&style=for-the-badge&color=FF7A18&labelColor=161b22&label=PROFILE+VIEWS" alt="Profile views"/>
-</p>
+  <a href="mailto:anushramesh2023@gmail.com"><img src="https://img.shields.io/badge/Email-30363D?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a></p>
 
 <p align="center"><img src="assets/hero-terminal.svg" width="860" alt="Terminal intro"/></p>
 
@@ -27,7 +25,7 @@
 
 ```javascript
 const anush = {
-  education: "B.Tech, Electrical & Computer Engineering",
+  education: "B.Tech ELC (Electrical & Computer Engineering)",
   university: "Amrita Vishwa Vidyapeetham, Coimbatore",
   graduating: 2027,
   currentRole: "AI & Edge Computing Intern @ Larsen & Toubro",
@@ -56,22 +54,40 @@ const anush = {
 
 ## 🛠️ Tech stack
 
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=py,c,cpp,rust,ts,js,react,nextjs,tailwind,fastapi,postgres,pytorch,tensorflow,opencv,docker,linux,aws,vercel,netlify,git,github,arduino,raspberrypi,vscode&perline=12&theme=dark" alt="Tech stack icons"/>
-  <br/><br/>
-  <img src="https://img.shields.io/badge/YOLOv11-FF7A18?style=flat-square&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logoColor=white"/>
-  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white"/>
-  <img src="https://img.shields.io/badge/RAG-30363D?style=flat-square&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Qdrant-DC244C?style=flat-square&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
-  <img src="https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white"/>
-  <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white"/>
-  <img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Roboflow-6706CE?style=flat-square&logoColor=white"/>
-</div>
+<table>
+<tr>
+<td width="170"><b>🧪 Languages</b></td>
+<td><img src="https://skillicons.dev/icons?theme=dark&perline=14&i=py,c,cpp,rust,java,ts,js,html,css,bash" height="44" alt="py,c,cpp,rust,java,ts,js,html,css,bash"/> <img src="https://img.shields.io/badge/SQL-336791?style=flat-square&logo=postgresql&logoColor=white" alt="SQL"/></td>
+</tr>
+<tr>
+<td width="170"><b>🎨 Frontend</b></td>
+<td><img src="https://skillicons.dev/icons?theme=dark&perline=14&i=react,nextjs,vite,tailwind,threejs" height="44" alt="react,nextjs,vite,tailwind,threejs"/> <img src="https://img.shields.io/badge/Framer_Motion-0055FF?style=flat-square&logo=framer&logoColor=white" alt="Framer Motion"/></td>
+</tr>
+<tr>
+<td width="170"><b>⚙️ Backend & APIs</b></td>
+<td><img src="https://skillicons.dev/icons?theme=dark&perline=14&i=fastapi,nodejs" height="44" alt="fastapi,nodejs"/> <img src="https://img.shields.io/badge/REST_APIs-30363D?style=flat-square&logoColor=white" alt="REST APIs"/> <img src="https://img.shields.io/badge/WebSockets-30363D?style=flat-square&logoColor=white" alt="WebSockets"/> <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit"/></td>
+</tr>
+<tr>
+<td width="170"><b>🗄️ Databases</b></td>
+<td><img src="https://skillicons.dev/icons?theme=dark&perline=14&i=postgres,supabase,sqlite" height="44" alt="postgres,supabase,sqlite"/> <img src="https://img.shields.io/badge/Qdrant_(vector_DB)-DC244C?style=flat-square&logoColor=white" alt="Qdrant (vector DB)"/></td>
+</tr>
+<tr>
+<td width="170"><b>🧠 AI / ML / CV</b></td>
+<td><img src="https://skillicons.dev/icons?theme=dark&perline=14&i=pytorch,tensorflow,sklearn,opencv" height="44" alt="pytorch,tensorflow,sklearn,opencv"/> <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy"/> <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas"/> <img src="https://img.shields.io/badge/YOLOv11-FF7A18?style=flat-square&logoColor=white" alt="YOLOv11"/> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain"/> <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logoColor=white" alt="LangGraph"/> <img src="https://img.shields.io/badge/RAG-30363D?style=flat-square&logoColor=white" alt="RAG"/> <img src="https://img.shields.io/badge/Roboflow-6706CE?style=flat-square&logoColor=white" alt="Roboflow"/></td>
+</tr>
+<tr>
+<td width="170"><b>☁️ Cloud & DevOps</b></td>
+<td><img src="https://skillicons.dev/icons?theme=dark&perline=14&i=aws,docker,linux,vercel,netlify,githubactions" height="44" alt="aws,docker,linux,vercel,netlify,githubactions"/> <img src="https://img.shields.io/badge/Render-46E3B7?style=flat-square&logoColor=black" alt="Render"/></td>
+</tr>
+<tr>
+<td width="170"><b>🔌 Embedded & IoT</b></td>
+<td><img src="https://skillicons.dev/icons?theme=dark&perline=14&i=arduino,raspberrypi" height="44" alt="arduino,raspberrypi"/> <img src="https://img.shields.io/badge/STM32-03234B?style=flat-square&logo=stmicroelectronics&logoColor=white" alt="STM32"/> <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" alt="ESP32"/> <img src="https://img.shields.io/badge/MQTT-660066?style=flat-square&logo=mqtt&logoColor=white" alt="MQTT"/> <img src="https://img.shields.io/badge/UART-30363D?style=flat-square&logoColor=white" alt="UART"/></td>
+</tr>
+<tr>
+<td width="170"><b>🧰 Tools & analytics</b></td>
+<td><img src="https://skillicons.dev/icons?theme=dark&perline=14&i=git,github,vscode" height="44" alt="git,github,vscode"/> <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter"/> <img src="https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/></td>
+</tr>
+</table>
 
 <p align="center"><img src="assets/divider.svg" width="860" alt=""/></p>
 
@@ -122,9 +138,9 @@ const anush = {
 
 ### 🚧 Building now
 
-| Project | Status |
+| Project | What it is |
 |---|---|
-| [**Tacktixs**](https://github.com/CoderAnush/Tacktixs) | A chess engine in Rust with two modes. **Engine mode** recommends the objectively strongest move with an NNUE evaluator over UCI. **Human mode** recommends the best *practical* move for a player of a given rating, using an opponent model trained on the Lichess open database. Engine strength is reported as a measured rating against anchor engines, not as a marketing claim. <br/>![status](https://img.shields.io/badge/status-implementation_starting-FF7A18?style=flat-square&labelColor=161b22) `Rust` |
+| [**Tacktixs**](https://github.com/CoderAnush/Tacktixs) | A chess engine in Rust with two modes. **Engine mode** recommends the objectively strongest move with an NNUE evaluator over UCI. **Human mode** recommends the best *practical* move for a player of a given rating, using an opponent model trained on the Lichess open database. Engine strength is reported as a measured rating against anchor engines, not as a marketing claim. <br/>`Rust` `NNUE` `UCI` |
 
 <sub>Also on my profile: daily problem-solving in [LeetCode](https://github.com/CoderAnush/LEETCODE-SOLUTIONS), [CodeForces](https://github.com/CoderAnush/CodeForces) and the [Striver A2Z DSA sheet](https://github.com/CoderAnush/Striver-A2Z-DSA-SHEET).</sub>
 
@@ -144,6 +160,10 @@ const anush = {
     </td>
   </tr>
 </table>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=CoderAnush&bg_color=0d1117&color=FF7A18&line=FF7A18&point=FFFFFF&area=true&area_color=FF7A18&hide_border=true&custom_title=Contribution%20Graph" alt="Contribution graph" />
+</p>
 
 <p align="center"><img src="assets/divider.svg" width="860" alt=""/></p>
 
