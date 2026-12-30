@@ -171,14 +171,18 @@ const anush = {
 
 <table align="center">
   <tr>
-    <td align="center">
+    <td align="center" valign="middle"><img src="assets/dhoni-1.jpg" width="230" alt="MS Dhoni - The process is more important than the results"/></td>
+    <td align="center" valign="middle" width="360">
       <h3><em>"The process is more important than the results."</em></h3>
       <sub>— MS Dhoni</sub>
       <br/><br/>
       <h3><em>"Let the work speak when the time comes."</em></h3>
     </td>
+    <td align="center" valign="middle"><img src="assets/dhoni-2.jpg" width="230" alt="MS Dhoni - Do it"/></td>
   </tr>
 </table>
+
+<p align="center"><sub>Photo credits: IPL / Chennai Super Kings. Images belong to their respective owners.</sub></p>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=17&duration=3600&pause=1600&color=8B949E&center=true&vCenter=true&width=760&height=34&lines=%22Till+the+full+stop+doesn%27t+come%2C+the+sentence+is+not+complete.%22+%E2%80%94+MS+Dhoni;%22The+process+is+more+important+than+the+results.%22+%E2%80%94+MS+Dhoni;%22Let+the+work+speak+when+the+time+comes.%22" alt="Rotating quotes" />
